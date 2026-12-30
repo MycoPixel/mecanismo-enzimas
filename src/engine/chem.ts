@@ -108,9 +108,9 @@ export interface Arrow {
   bend?: number;
 }
 
-const VALENCE: Record<string, number> = { H: 1, C: 4, N: 5, O: 6, F: 7, Cl: 7, Br: 7, I: 7, Mg: 2, P: 5 };
+const VALENCE: Record<string, number> = { H: 1, C: 4, N: 5, O: 6, F: 7, Cl: 7, Br: 7, I: 7, Mg: 2, P: 5, S: 6 };
 const OCTET = new Set(['C', 'N', 'O', 'F', 'Cl', 'Br', 'I']);
-const HETERO_WITH_PAIRS = new Set(['N', 'O', 'F', 'Cl', 'Br', 'I']);
+const HETERO_WITH_PAIRS = new Set(['N', 'O', 'S', 'F', 'Cl', 'Br', 'I']);
 
 export const bondKey = (a: string, b: string) => (a < b ? `${a}|${b}` : `${b}|${a}`);
 

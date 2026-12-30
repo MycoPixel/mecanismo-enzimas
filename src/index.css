@@ -20,6 +20,7 @@
   --chlorine: #82da93;
   --magnesium: #a9d6c2;
   --phosphorus: #ffbc5e;
+  --sulfur: #e9d45c;
   --residue: #62d6d0;
   --btn-bg: #22332f;
   --serif: 'Source Serif 4', Charter, Georgia, serif;
@@ -45,6 +46,7 @@
   --chlorine: #1a7a41;
   --magnesium: #3b6a59;
   --phosphorus: #9c5500;
+  --sulfur: #806000;
   --residue: #0f6e78;
   --btn-bg: #edf0f3;
 }
@@ -373,6 +375,7 @@ h1 {
   font-size: 13px;
   font-weight: 700;
 }
+.scheme-arrow span { white-space: nowrap; }
 .scheme-arrow svg { display: block; width: 48px; height: 12px; }
 @media (max-width: 620px) {
   .scheme-flow { flex-direction: column; padding: 14px 6px; gap: 2px; }

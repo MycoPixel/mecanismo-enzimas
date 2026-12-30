@@ -12,6 +12,7 @@ const COLORS: Record<string, string> = {
   Cl: 'var(--chlorine)',
   Mg: 'var(--magnesium)',
   P: 'var(--phosphorus)',
+  S: 'var(--sulfur)',
   B: 'var(--ink)',
 };
 const colorOf = (el: string) => COLORS[el] ?? 'var(--text)';
