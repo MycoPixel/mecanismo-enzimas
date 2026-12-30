@@ -1,4 +1,5 @@
 /** Todos los mecanismos, para revisarlos con scripts/check-mechanisms.mjs. */
 import { aldolase } from './aldolase/mechanism.ts';
+import { tim } from './tim/mechanism.ts';
 
-export const MECHANISMS = { aldolase };
+export const MECHANISMS = { aldolase, tim };

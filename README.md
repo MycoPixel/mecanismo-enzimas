@@ -8,6 +8,7 @@ Enzimas incluidas:
 | Enzima | Ruta | EC |
 | --- | --- | --- |
 | Fructosa-bisfosfato aldolasa (clase I) | Glucólisis | 4.1.2.13 |
+| Triosa fosfato isomerasa (TIM) | Glucólisis | 5.3.1.1 |
 
 ## Uso
 
@@ -38,8 +39,10 @@ Para publicarla en Vercel, importa el repositorio. Vercel detecta Vite sin confi
 existe. No comprueba la estereoquímica ni que el mecanismo sea el correcto:
 eso hay que revisarlo contra la literatura.
 
-## Sobre el mecanismo de la aldolasa
+## Sobre los mecanismos
 
-Es un mecanismo propuesto. El papel de Tyr363 es el menos establecido, las
-transferencias de protón mediadas por agua se dibujan directas y el diagrama de
-energía es cualitativo.
+Son mecanismos propuestos; cada uno indica en la app sus fuentes y sus límites.
+En la TIM se dibuja la vía clásica (His95 traslada el protón entre los oxígenos),
+aunque no es la única que se ha propuesto. En la aldolasa, el papel de Tyr363 es
+el menos establecido y las transferencias de protón mediadas por agua se dibujan
+directas. Los diagramas de energía son cualitativos.
