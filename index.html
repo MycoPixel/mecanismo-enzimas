@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Enzymes in Motion</title>
+    <meta name="description" content="Animated catalytic mechanisms of metabolic enzymes." />
+    <meta property="og:title" content="Enzymes in Motion" />
+    <meta property="og:description" content="Animated catalytic mechanisms of metabolic enzymes." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Atkinson+Hyperlegible:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      // Aplica el tema correcto antes del primer paint, para evitar un
+      // parpadeo del tema equivocado mientras carga React.
+      (function () {
+        try {
+          var stored = localStorage.getItem('enzimas-theme');
+          var theme =
+            stored === 'light' || stored === 'dark'
+              ? stored
+              : window.matchMedia('(prefers-color-scheme: dark)').matches
+                ? 'dark'
+                : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+      // Aplica el idioma correcto (guardado, o autodetectado del navegador)
+      // antes del primer paint, para evitar un parpadeo del idioma equivocado.
+      (function () {
+        try {
+          var stored = localStorage.getItem('enzimas-lang');
+          var lang;
+          if (stored === 'en' || stored === 'es') {
+            lang = stored;
+          } else {
+            var nav = (navigator.languages && navigator.languages[0]) || navigator.language || 'en';
+            lang = nav.toLowerCase().indexOf('es') === 0 ? 'es' : 'en';
+          }
+          document.documentElement.setAttribute('lang', lang);
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,45 @@
+# Enzimas en movimiento
+
+Mecanismos catalíticos de enzimas del metabolismo, dibujados con flechas curvas.
+El motor de dibujo y el formato vienen de [MycoPixel/Mecanismos](https://github.com/MycoPixel/Mecanismos).
+
+Enzimas incluidas:
+
+| Enzima | Ruta | EC |
+| --- | --- | --- |
+| Fructosa-bisfosfato aldolasa (clase I) | Glucólisis | 4.1.2.13 |
+
+## Uso
+
+Requiere Node 22.18 o superior.
+
+```bash
+npm install
+npm run dev      # http://localhost:3000
+npm test         # revisa que las flechas den moléculas posibles
+npm run build    # deja el sitio en dist/
+```
+
+Para publicarla en Vercel, importa el repositorio. Vercel detecta Vite sin configuración.
+
+## Agregar una enzima
+
+1. Crea `src/enzymes/<nombre>/mechanism.ts`. Solo se dibuja la estructura inicial;
+   cada etapa siguiente sale de aplicar las flechas a la anterior
+   (`'o>c'`: un par libre forma un enlace; `'c=o>o'`: el par π pasa al oxígeno).
+   Los residuos del sitio activo son átomos `el: 'R'` con `tag: 'Lys229'`.
+2. Crea `src/enzymes/<nombre>/index.ts` con los pasos, textos (es/en), perfil de
+   energía, notas, referencias y preguntas. `aldolase/` sirve de plantilla.
+3. Regístrala en `src/enzymes/index.ts` y en `src/enzymes/mechanisms.ts`
+   (la clave en este último debe ser el nombre de la carpeta).
+4. Ejecuta `npm test`.
+
+`npm test` comprueba valencias, caracteres y que cada paso apunte a un dibujo que
+existe. No comprueba la estereoquímica ni que el mecanismo sea el correcto:
+eso hay que revisarlo contra la literatura.
+
+## Sobre el mecanismo de la aldolasa
+
+Es un mecanismo propuesto. El papel de Tyr363 es el menos establecido, las
+transferencias de protón mediadas por agua se dibujan directas y el diagrama de
+energía es cualitativo.
