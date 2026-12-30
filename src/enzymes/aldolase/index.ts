@@ -141,8 +141,6 @@ export const aldolase: ReactionModule = {
   references: [
     { label: 'M-CSA, entry 222: fructose-bisphosphate aldolase (class I)', url: 'https://www.ebi.ac.uk/thornton-srv/m-csa/entry/222' },
     { label: 'Aldolase Lab, Boston University: proposed mechanism', url: 'https://www.bu.edu/aldolase/lab/research.html' },
-    { label: 'J. Biol. Chem.: High resolution reaction intermediates of rabbit muscle aldolase', url: 'https://www.jbc.org/article/S0021-9258(20)56750-1/fulltext' },
-    { label: 'J. Biol. Chem.: Stereospecific proton transfer by a mobile catalyst', url: 'https://www.jbc.org/article/S0021-9258(20)59879-7/fulltext' },
   ],
   quiz: [
     {

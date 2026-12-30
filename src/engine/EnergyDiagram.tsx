@@ -16,7 +16,7 @@ const PLOT_BOTTOM = H - 24;
 // límite inferior de las etiquetas, para que nunca se salgan del viewBox
 const LABEL_MAX_Y = H - 4;
 
-const SAMPLES = 40;
+const SAMPLES = 200;
 
 export function EnergyDiagram({ t, energy, lang }: EnergyDiagramProps) {
   // Muestreamos la curva para conocer su rango real. El diagrama se ajusta
