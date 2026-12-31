@@ -11,6 +11,7 @@ Enzimas incluidas:
 | Triosa fosfato isomerasa (TIM) | Glucólisis | 5.3.1.1 |
 | Gliceraldehído 3-fosfato deshidrogenasa (GAPDH) | Glucólisis | 1.2.1.12 |
 | Fosfoglicerato quinasa (PGK) | Glucólisis | 2.7.2.3 |
+| Fosfoglicerato mutasa (PGAM, dependiente de 2,3-BPG) | Glucólisis | 5.4.2.11 |
 
 ## Uso
 

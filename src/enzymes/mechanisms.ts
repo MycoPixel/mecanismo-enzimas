@@ -3,5 +3,6 @@ import { aldolase } from './aldolase/mechanism.ts';
 import { tim } from './tim/mechanism.ts';
 import { gapdh } from './gapdh/mechanism.ts';
 import { pgk } from './pgk/mechanism.ts';
+import { pgm } from './pgm/mechanism.ts';
 
-export const MECHANISMS = { aldolase, tim, gapdh, pgk };
+export const MECHANISMS = { aldolase, tim, gapdh, pgk, pgm };
