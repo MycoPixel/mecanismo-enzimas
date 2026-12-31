@@ -343,7 +343,7 @@ function place(drawing: Drawing, blocked: Map<string, number[]>): Scene {
       const angle = freeAngle(all, [-Math.PI / 4, (-3 * Math.PI) / 4, -Math.PI / 2, Math.PI / 4, (3 * Math.PI) / 4, Math.PI / 2, 0, Math.PI]);
       const where = add(p, scale(dir(angle), Math.max(r, 6) + (delta ? 13 : usedPairs.length ? 13 : 9)));
       if (delta) scene.deltas.push({ atom: atom.id, p: where, text: delta });
-      else scene.charges.push({ atom: atom.id, p: where, text: atom.q > 0 ? '+' : '−' });
+      else scene.charges.push({ atom: atom.id, p: where, text: `${Math.abs(atom.q) > 1 ? Math.abs(atom.q) : ''}${atom.q > 0 ? '+' : '−'}` });
     }
   }
 

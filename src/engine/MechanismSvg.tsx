@@ -136,6 +136,8 @@ function Marks({ scene, id, p }: { scene: Scene; id: string; p: Point }) {
         .filter((c) => c.atom === id)
         .map((c) => {
           const [x, y] = shift(c.p);
+          // ±1 va dentro de un círculo; 2+ y más, escrito
+          if (c.text.length > 1) return <SvgText key="q" text={c.text} x={x} y={y} size={13} fill={color} />;
           return (
             <g key="q">
               <circle cx={fmt(x)} cy={fmt(y)} r={6.5} fill="none" stroke={color} strokeWidth={1.2} />
