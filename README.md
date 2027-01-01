@@ -9,6 +9,7 @@ Enzimas incluidas:
 | --- | --- | --- |
 | Hexoquinasa (HK) | Glucólisis | 2.7.1.1 |
 | Fosfoglucosa isomerasa (PGI) | Glucólisis | 5.3.1.9 |
+| Fosfofructoquinasa 1 (PFK-1) | Glucólisis | 2.7.1.11 |
 | Fructosa-bisfosfato aldolasa (clase I) | Glucólisis | 4.1.2.13 |
 | Triosa fosfato isomerasa (TIM) | Glucólisis | 5.3.1.1 |
 | Gliceraldehído 3-fosfato deshidrogenasa (GAPDH) | Glucólisis | 1.2.1.12 |

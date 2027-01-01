@@ -8,5 +8,6 @@ import { enolase } from './enolase/mechanism.ts';
 import { pk } from './pk/mechanism.ts';
 import { hk } from './hk/mechanism.ts';
 import { pgi } from './pgi/mechanism.ts';
+import { pfk } from './pfk/mechanism.ts';
 
-export const MECHANISMS = { aldolase, tim, gapdh, pgk, pgm, enolase, pk, hk, pgi };
+export const MECHANISMS = { aldolase, tim, gapdh, pgk, pgm, enolase, pk, hk, pgi, pfk };
