@@ -6,9 +6,10 @@ import { phosphoglycerateKinase } from './pgk';
 import { phosphoglycerateMutase } from './pgm';
 import { enolaseReaction } from './enolase';
 import { pyruvateKinase } from './pk';
+import { hexokinase } from './hk';
 
 /** Para agregar una enzima: una carpeta nueva y una línea aquí (ver README). */
-export const ENZYMES: ReactionModule[] = [aldolase, triosephosphateIsomerase, glyceraldehyde3PhosphateDehydrogenase, phosphoglycerateKinase, phosphoglycerateMutase, enolaseReaction, pyruvateKinase];
+export const ENZYMES: ReactionModule[] = [hexokinase, aldolase, triosephosphateIsomerase, glyceraldehyde3PhosphateDehydrogenase, phosphoglycerateKinase, phosphoglycerateMutase, enolaseReaction, pyruvateKinase];
 
 export const ENZYMES_BY_KEY: Record<string, ReactionModule> = Object.fromEntries(ENZYMES.map((e) => [e.key, e]));
 
