@@ -8,7 +8,7 @@ export type Lang = 'en' | 'es';
 export type LocalizedText = Record<Lang, string>;
 
 /** Vía metabólica a la que pertenece la enzima. */
-export type ReactionCategory = 'glycolysis' | 'gluconeogenesis' | 'tca' | 'ppp' | 'other';
+export type ReactionCategory = 'glycolysis' | 'fermentation' | 'gluconeogenesis' | 'tca' | 'ppp' | 'other';
 
 export interface QuizOption {
   text: LocalizedText;
