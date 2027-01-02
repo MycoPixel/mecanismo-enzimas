@@ -21,6 +21,7 @@ Enzimas incluidas:
 | Piruvato deshidrogenasa (E1) | Oxidación del piruvato | 1.2.4.1 |
 | Dihidrolipoil acetiltransferasa (E2) | Oxidación del piruvato | 2.3.1.12 |
 | Dihidrolipoil deshidrogenasa (E3) | Oxidación del piruvato | 1.8.1.4 |
+| Citrato sintasa | Ciclo de Krebs | 2.3.3.1 |
 
 ## Uso
 
