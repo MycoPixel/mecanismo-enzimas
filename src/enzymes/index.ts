@@ -14,9 +14,10 @@ import { pyruvateDehydrogenase } from './pdh';
 import { dihydrolipoylAcetyltransferase } from './e2';
 import { dihydrolipoylDehydrogenase } from './e3';
 import { citrateSynthase } from './cs';
+import { aconitase } from './acn';
 
 /** Para agregar una enzima: una carpeta nueva y una línea aquí (ver README). */
-export const ENZYMES: ReactionModule[] = [hexokinase, phosphoglucoseIsomerase, phosphofructokinase, aldolase, triosephosphateIsomerase, glyceraldehyde3PhosphateDehydrogenase, phosphoglycerateKinase, phosphoglycerateMutase, enolaseReaction, pyruvateKinase, lactateDehydrogenase, pyruvateDehydrogenase, dihydrolipoylAcetyltransferase, dihydrolipoylDehydrogenase, citrateSynthase];
+export const ENZYMES: ReactionModule[] = [hexokinase, phosphoglucoseIsomerase, phosphofructokinase, aldolase, triosephosphateIsomerase, glyceraldehyde3PhosphateDehydrogenase, phosphoglycerateKinase, phosphoglycerateMutase, enolaseReaction, pyruvateKinase, lactateDehydrogenase, pyruvateDehydrogenase, dihydrolipoylAcetyltransferase, dihydrolipoylDehydrogenase, citrateSynthase, aconitase];
 
 export const ENZYMES_BY_KEY: Record<string, ReactionModule> = Object.fromEntries(ENZYMES.map((e) => [e.key, e]));
 
