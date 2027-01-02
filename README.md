@@ -19,6 +19,7 @@ Enzimas incluidas:
 | Piruvato quinasa (PK) | Glucólisis | 2.7.1.40 |
 | Lactato deshidrogenasa (LDH) | Fermentación | 1.1.1.27 |
 | Piruvato deshidrogenasa (E1) | Oxidación del piruvato | 1.2.4.1 |
+| Dihidrolipoil acetiltransferasa (E2) | Oxidación del piruvato | 2.3.1.12 |
 
 ## Uso
 
