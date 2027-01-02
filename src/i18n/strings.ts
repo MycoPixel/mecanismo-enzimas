@@ -3,6 +3,7 @@ import type { Lang, LocalizedText, ReactionCategory } from '../engine/types';
 export const CATEGORY_NAMES: Record<ReactionCategory, LocalizedText> = {
   glycolysis: { en: 'Glycolysis', es: 'Glucólisis' },
   fermentation: { en: 'Fermentation', es: 'Fermentación' },
+  pyruvate: { en: 'Pyruvate oxidation', es: 'Oxidación del piruvato' },
   gluconeogenesis: { en: 'Gluconeogenesis', es: 'Gluconeogénesis' },
   tca: { en: 'Citric acid cycle', es: 'Ciclo de Krebs' },
   ppp: { en: 'Pentose phosphate pathway', es: 'Vía de las pentosas fosfato' },

@@ -10,5 +10,6 @@ import { hk } from './hk/mechanism.ts';
 import { pgi } from './pgi/mechanism.ts';
 import { pfk } from './pfk/mechanism.ts';
 import { ldh } from './ldh/mechanism.ts';
+import { pdh } from './pdh/mechanism.ts';
 
-export const MECHANISMS = { aldolase, tim, gapdh, pgk, pgm, enolase, pk, hk, pgi, pfk, ldh };
+export const MECHANISMS = { aldolase, tim, gapdh, pgk, pgm, enolase, pk, hk, pgi, pfk, ldh, pdh };
