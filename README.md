@@ -23,6 +23,7 @@ Enzimas incluidas:
 | Dihidrolipoil deshidrogenasa (E3) | Oxidación del piruvato | 1.8.1.4 |
 | Citrato sintasa | Ciclo de Krebs | 2.3.3.1 |
 | Aconitasa | Ciclo de Krebs | 4.2.1.3 |
+| Isocitrato deshidrogenasa | Ciclo de Krebs | 1.1.1.42 |
 
 ## Uso
 

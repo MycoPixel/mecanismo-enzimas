@@ -65,7 +65,9 @@ function labelAtom(atom: Atom, bonds: Bond[], pos: Map<string, Point>): LaidAtom
     return { atom, p, symbol: atom.tag, side: '', sideAt: 'right', r: half, ext: { l: half, r: half, u: 11, d: 11 } };
   }
   const near = neighbours(bonds, atom.id);
-  const show = atom.el !== 'C' || Boolean(atom.label) || near.length <= 1 || atom.q !== 0 || atom.rad > 0;
+  // Un carbono con dos dobles enlaces (CO₂) se rotula: sin la C parece un solo enlace largo.
+  const cumulated = bonds.filter((b) => b.order === 2 && (b.a === atom.id || b.b === atom.id)).length === 2;
+  const show = atom.el !== 'C' || Boolean(atom.label) || near.length <= 1 || atom.q !== 0 || atom.rad > 0 || cumulated;
   const side = atom.group ?? (atom.h ? `H${sub(atom.h)}` : '');
   const symbol = show ? atom.el : '';
   const text = show ? side : '';
